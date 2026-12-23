@@ -1,0 +1,23 @@
+PERSONAL MINI-TOOLKIT — PLAN
+
+TOOLS
+1. To-Do List: Lets the user add tasks, view saved tasks, and remove tasks while the program is running.
+2. Simple Calculator: Performs addition, subtraction, multiplication, and division after checking the user's inputs and operation choice.
+3. Number Guessing Game: Asks the user to guess a randomly selected number and repeats until the correct number is guessed.
+
+EXACT MAIN MENU
+=================================
+       PERSONAL MINI-TOOLKIT
+=================================
+1. To-Do List
+2. Simple Calculator
+3. Number Guessing Game
+4. Quit
+Enter your choice (1-4):
+
+CONCEPTS USED
+- Main menu: while loop, if/elif/else conditionals, input, and f-strings.
+- To-Do List: a list that changes using append() and pop(), a loop for its submenu, and conditionals for user choices.
+- Simple Calculator: conditionals to select an operation, numeric conversion, error handling, and f-strings.
+- Number Guessing Game: a while loop, random number generation, conditionals to compare guesses, and f-strings.
+- Invalid input: friendly messages and checks so unexpected choices do not stop the program.
